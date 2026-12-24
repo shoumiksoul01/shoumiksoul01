@@ -10,13 +10,13 @@
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## About Me
+## <img src="assets/h-about-me.svg" alt="About Me" height="36"/>
 
 I'm a final-year Software Engineering student at Daffodil International University, with a CGPA of **3.92/4.00**. I research how well large language models support clinical decisions in resource-limited healthcare, and I build web and machine-learning projects along the way. Currently teaching code at Dreamers Academy and looking for tech and academia roles.
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Featured Projects
+## <img src="assets/h-featured-projects.svg" alt="Featured Projects" height="36"/>
 
 <table>
 <tr>
@@ -60,14 +60,14 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Research
+## <img src="assets/h-research.svg" alt="Research" height="36"/>
 
 - **LLM evaluation for clinical decision support** (ongoing): comparing Llama 3.3-70B, Gemini 2.0 Flash and DeepSeek-R1 against GPT-4o mini for resource-limited healthcare, plus diabetes risk prediction with XGBoost and SHAP on the DiaBD dataset (5,288 patients). Journal manuscript in progress.
 - **Android malware concept drift detection** (ongoing): how a detector's accuracy changes as malware evolves, using the McNdroid dataset.
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Skills
+## <img src="assets/h-skills.svg" alt="Skills" height="36"/>
 
 **Web apps** ![React](https://img.shields.io/badge/React-4B0E6B?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-4B0E6B?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-4B0E6B?style=flat-square) ![Laravel](https://img.shields.io/badge/Laravel-4B0E6B?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-4B0E6B?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-4B0E6B?style=flat-square)
 
@@ -81,7 +81,7 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Experience
+## <img src="assets/h-experience.svg" alt="Experience" height="36"/>
 
 - **Coding Instructor (Part-Time)**, Dreamers Academy · Oct 2026 – Present
 - **Research Assistant**, NanoBio Technology Center, DIU · Dec 2026 – Present
@@ -92,7 +92,7 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Education
+## <img src="assets/h-education.svg" alt="Education" height="36"/>
 
 - **B.Sc. in Software Engineering**, Daffodil International University · 2023 – Present · CGPA 3.92/4.00
 - **HSC (Science)**, Govt. Sundarban Adarsha College · 2019 – 2021 · GPA 5.00/5.00
@@ -100,7 +100,7 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## Certifications
+## <img src="assets/h-certifications.svg" alt="Certifications" height="36"/>
 
 <details>
 <summary><b>6 certifications with verify links</b></summary>
@@ -119,7 +119,7 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
-## GitHub Stats
+## <img src="assets/h-github-stats.svg" alt="GitHub Stats" height="36"/>
 
 <div align="center">
 
