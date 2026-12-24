@@ -69,6 +69,12 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 ## <img src="assets/h-skills.svg" alt="Skills" height="36"/>
 
+<img src="assets/skills.svg" alt="Scrolling strip of my tech stack" width="100%"/>
+
+<details>
+<summary><b>Skills by category</b></summary>
+<br/>
+
 **Web apps** ![React](https://img.shields.io/badge/React-4B0E6B?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-4B0E6B?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-4B0E6B?style=flat-square) ![Laravel](https://img.shields.io/badge/Laravel-4B0E6B?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-4B0E6B?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-4B0E6B?style=flat-square)
 
 **Models** ![Python](https://img.shields.io/badge/Python-4B0E6B?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4B0E6B?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-4B0E6B?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-4B0E6B?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-4B0E6B?style=flat-square)
@@ -78,6 +84,8 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 **Data** ![MySQL](https://img.shields.io/badge/MySQL-4B0E6B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-4B0E6B?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-4B0E6B?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4B0E6B?style=flat-square)
 
 **Also** ![Java](https://img.shields.io/badge/Java-4B0E6B?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4B0E6B?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-4B0E6B?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-4B0E6B?style=flat-square)
+
+</details>
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
