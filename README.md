@@ -90,6 +90,8 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=shoumiksoul01&hide_border=true&background=0C0C0C&ring=B600A8&fire=E58BE0&currStreakLabel=E58BE0&currStreakNum=D7E2EA&sideNums=D7E2EA&sideLabels=BBCCD7&dates=9AA5AF" height="160"/>
 
 
-<img alt="GitHub contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=shoumiksoul01&bg_color=0C0C0C&color=D7E2EA&line=B600A8&point=E58BE0&area=true&area_color=7621B0&hide_border=true" width="100%"/>
+<br/>
+
+<img alt="GitHub contribution graph" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shoumiksoul01&theme=radical" width="80%"/>
 
 </div>
