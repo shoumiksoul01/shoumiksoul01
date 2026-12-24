@@ -1,147 +1,92 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Sk%20Shoumik%20Haque&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Builder%20%7C%20Researcher&descAlignY=58&descSize=18&descColor=a0c4ff" width="100%"/>
+<a href="https://shoumiksoul01.github.io"><img src="assets/id-card.svg" alt="Sk Shoumik Haque, Software Engineer" width="100%"/></a>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=600&lines=Final-Year+SWE+%40+Daffodil+International+University;Building+TryOn.ai+%E2%80%94+B2B+SaaS+Platform;LLM+Researcher+%7C+Full-Stack+Developer;CGPA%3A+3.94+%2F+4.00)](https://git.io/typing-svg)
-
-<p>
-  <a href="https://linkedin.com/in/sheikh-shoumik-haque"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://shoumiksoul01.github.io"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-  <a href="mailto:sheikhshoumik64@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/shoumiksoul01"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-![Profile Views](https://komarev.com/ghpvc/?username=shoumiksoul01&style=flat-square&color=60A5FA&label=Profile+Views)
+<a href="https://shoumiksoul01.github.io"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7621B0?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+<a href="https://linkedin.com/in/sheikh-shoumik-haque"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-5A1486?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:sheikhshoumik64@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-B600A8?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-## 🚀 Flagship Project
+## About Me
 
-<table>
-<tr>
-<td width="100%">
+I'm a final-year Software Engineering student at Daffodil International University, with a CGPA of **3.92/4.00**. I research how well large language models support clinical decisions in resource-limited healthcare, and I build web and machine-learning projects along the way. Currently teaching code at Dreamers Academy and looking for tech and academia roles.
 
-### 🧥 [TryOn.ai](https://vton-saas-zeta.vercel.app) — B2B SaaS Virtual Try-On Platform
-> *Helping Bangladeshi clothing e-commerce brands offer AI-powered virtual try-on to their customers*
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-Built a production-ready B2B SaaS platform with a **tier-gated dashboard**, embeddable **widget.js** for zero-code shop integration, and a **FastAPI backend** handling async AI inference. Integrated **fashn.ai** (Pro) and **IDM-VTON via HuggingFace ZeroGPU** (Starter) with skin tone detection using OpenCV + scikit-learn.
+## Featured Projects
 
-`Next.js 15` `Tailwind CSS` `FastAPI` `Supabase` `HuggingFace` `Vercel` `Render`
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **TryOn.ai** | B2B virtual try-on SaaS: merchants embed a widget, customers see themselves in any garment | Next.js, FastAPI, Supabase, IDM-VTON | [Live](https://vton-saas-zeta.vercel.app) · [Code](https://github.com/shoumiksoul01/vton-saas) |
+| **Salon & Parlour Booking** | Final-year, two-person project: bilingual booking with live queue and 530+ backend tests | React, TypeScript, FastAPI, Cloudflare | [Live](https://salon-platform.sheikhshoumik64.workers.dev/) · [Code](https://github.com/shoumiksoul01/salon-platform) |
+| **SignSpeak** | ASL fingerspelling to text and speech in the browser | TensorFlow.js, MediaPipe, MobileNetV2 | [Live](https://shoumiksoul01.github.io/signspeak/) · [Code](https://github.com/shoumiksoul01/signspeak) |
+| **Sign Language to Text** | Real-time recognizer, 97.99% accuracy on a held-out test split | MediaPipe, scikit-learn, ONNX | [Live](https://shoumiksoul01.github.io/sign-language-to-text) · [Code](https://github.com/shoumiksoul01/sign-language-to-text) |
+| **Exam Ease** | Capstone: academic scheduling with role-based dashboards, team of 3 | Java, React, UML | [Code](https://github.com/shoumiksoul01/Exam-Ease) |
+| **Fourth Wall** | Movie dialogue platform with Google sign-in and admin moderation | React, Firebase, Vite | [Code](https://github.com/shoumiksoul01/Fourth-Wall) |
 
-[![Live](https://img.shields.io/badge/Live-vton--saas--zeta.vercel.app-60A5FA?style=flat-square&logo=vercel)](https://vton-saas-zeta.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-vton--saas-181717?style=flat-square&logo=github)](https://github.com/shoumiksoul01/vton-saas)
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-</td>
-</tr>
-</table>
+## Research
 
----
+- **LLM evaluation for clinical decision support** (ongoing): comparing Llama 3.3-70B, Gemini 2.0 Flash and DeepSeek-R1 against GPT-4o mini for resource-limited healthcare, plus diabetes risk prediction with XGBoost and SHAP on the DiaBD dataset (5,288 patients). Journal manuscript in progress.
+- **Android malware concept drift detection** (ongoing): how a detector's accuracy changes as malware evolves, using the McNdroid dataset.
 
-## 🔬 Research
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-**LLM Evaluation for Clinical Decision Support** *(Ongoing — 2026)*
+## Skills
 
-Evaluating open-source LLMs — Llama 3.3-70B (Groq), Gemini 2.0 Flash, DeepSeek-R1 — against GPT-4o mini for clinical decision making in resource-limited healthcare settings. Using **XGBoost** for disease risk prediction, **SHAP** for explainability, and the **IMPACT scoring framework** for LLM evaluation.
+**Web apps** ![React](https://img.shields.io/badge/React-4B0E6B?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-4B0E6B?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-4B0E6B?style=flat-square) ![Laravel](https://img.shields.io/badge/Laravel-4B0E6B?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-4B0E6B?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-4B0E6B?style=flat-square)
 
-`Python` `XGBoost` `SHAP` `Scikit-learn` `Groq API` `Gemini API`
+**Models** ![Python](https://img.shields.io/badge/Python-4B0E6B?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-4B0E6B?style=flat-square) ![XGBoost](https://img.shields.io/badge/XGBoost-4B0E6B?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-4B0E6B?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-4B0E6B?style=flat-square)
 
----
+**Computer vision** ![MediaPipe](https://img.shields.io/badge/MediaPipe-4B0E6B?style=flat-square) ![TensorFlow.js](https://img.shields.io/badge/TensorFlow.js-4B0E6B?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-4B0E6B?style=flat-square)
 
-## 🛠️ Tech Stack
+**Data** ![MySQL](https://img.shields.io/badge/MySQL-4B0E6B?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-4B0E6B?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-4B0E6B?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4B0E6B?style=flat-square)
 
-**Frontend**
+**Also** ![Java](https://img.shields.io/badge/Java-4B0E6B?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-4B0E6B?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-4B0E6B?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-4B0E6B?style=flat-square)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-**Backend & Database**
+## Experience
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+- **Coding Instructor (Part-Time)**, Dreamers Academy · Oct 2026 – Present
+- **Research Assistant**, NanoBio Technology Center, DIU · Dec 2026 – Present
+- **Campus Ambassador**, Skill Jobs · 2026 – Present
+- **Executive Member**, DIU Data Science Club · 2024 – Present
+- **Remote Junior IT Officer**, Red Network Ltd. · Dec 2025 – Apr 2026
+- **Campus Ambassador**, CareTutors at DIU · Jan 2025 – Jan 2026
 
-**ML / AI**
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square&logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-4B8BBE?style=flat-square&logo=python&logoColor=white)
+## Education
 
-**Tools & Cloud**
+- **B.Sc. in Software Engineering**, Daffodil International University · 2023 – Present · CGPA 3.92/4.00
+- **HSC (Science)**, Govt. Sundarban Adarsha College · 2019 – 2021 · GPA 5.00/5.00
+- **SSC (Science)**, Khulna Zilla School · GPA 5.00/5.00
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_Cloud_Security-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+<img src="assets/divider.svg" alt="" width="100%"/>
 
----
-
-## 📂 Other Projects
-
-| Project | Stack | Description | Link |
-|---------|-------|-------------|------|
-| **Fourth Wall** | React · Firebase · Vite | Full-stack movie dialogue platform with Google Auth, admin moderation, and user-generated content | [GitHub](https://github.com/shoumiksoul01/Fourth-Wall) |
-| **Exam Ease** | Java · React · System Design | Centralized academic scheduling system with role-based dashboards — Capstone Project | [GitHub](https://github.com/shoumiksoul01/Exam-Ease) |
-| **Blood Bank Management System** | Java · MySQL | Donor-patient matching with blood group filtering and eligibility validation | [GitHub](https://github.com/shoumiksoul01/Blood-Bank-Management-System) |
-
----
-
-## 💼 Experience
-
-**👨‍🏫 Coding Instructor** — Dreamers Academy *(Oct 2026 – Present)*
-Teaching Python, Scratch, HTML, CSS, and JavaScript through live online classes in Bangla and English, both 1:1 and in batches
-
-**🖥️ Remote IT Officer** — Red Network Ltd. *(Dec 2025 – Apr 2026)*
-Remote technical support, infrastructure monitoring, AWS Cloud Security-aligned configuration tasks
-
-**📢 Campus Ambassador** — CareTutors @ DIU *(Jan 2025 – Jan 2026)*
-Organized booth at DIU Job Utshab, digital outreach campaigns, 200+ students engaged
-
-**📊 Executive Member** — DIU Data Science Club *(2024 – Present)*
-Peer teaching sessions on data science, ML, and AI tools
-
----
-
-## 🏅 Certifications
+## Certifications
 
 | Certification | Issuer | Year |
 |---------------|--------|------|
-| ☁️ AWS Academy Graduate — Cloud Security Foundations | Amazon Web Services | 2026 |
-| 🌐 Web Development with HTML, CSS & JavaScript | CodeSignal | 2026 |
-| 🐘 PHP Laravel Basics | CodeSignal | 2026 |
-| 🤖 Getting Started with Machine Learning Algorithms | Simplilearn | 2026 |
-| 🧠 AI Tools for Education | Microsoft | 2026 |
-| 📚 Learning Process for Teachers and Trainers | Alison | 2026 |
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
+| ☁️ [AWS Academy Graduate — Cloud Security Foundations](https://www.credly.com/go/r64V8zmr) | Amazon Web Services | 2026 |
+| 🌐 [Web Development with HTML, CSS & JavaScript](https://codesignal.com/learn/certificates/cmnbw5547004nju04fekws9pb/courses/60) | CodeSignal | 2026 |
+| 🐘 [PHP Laravel Basics](https://codesignal.com/learn/certificates/cmnbw5547004nju04fekws9pb/courses/664) | CodeSignal | 2026 |
+| 🤖 [Getting Started with Machine Learning Algorithms](https://simpli-web.app.link/e/dHwlssMUQ3b) | Simplilearn | 2026 |
+| 🧠 [AI Tools for Education](https://learn.microsoft.com/en-us/users/sheikhshoumik-0008/achievements/9axjneju) | Microsoft | 2026 |
+| 📚 [Learning Process for Teachers and Trainers](https://alison.com/verify/092be67827) | Alison | 2026 |
 
 
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-
-<img src="https://streak-stats.demolab.com?user=shoumiksoul01&theme=tokyonight&hide_border=true&background=0d1117&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA" height="160"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shoumiksoul01&theme=tokyonight" width="80%"/>
-
-</div>
-
----
+## GitHub Stats
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%"/>
+<img alt="GitHub streak" src="https://streak-stats.demolab.com?user=shoumiksoul01&hide_border=true&background=0C0C0C&ring=B600A8&fire=E58BE0&currStreakLabel=E58BE0&currStreakNum=D7E2EA&sideNums=D7E2EA&sideLabels=BBCCD7&dates=9AA5AF" height="160"/>
 
 </div>
