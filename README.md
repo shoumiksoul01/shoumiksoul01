@@ -81,6 +81,14 @@ I'm a final-year Software Engineering student at Daffodil International Universi
 
 <img src="assets/divider.svg" alt="" width="100%"/>
 
+## <img src="assets/h-journey.svg" alt="Journey" height="36"/>
+
+<div align="center">
+<img src="assets/journey.svg" alt="Timeline from SSC to Research Assistant" width="720"/>
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
 ## <img src="assets/h-experience.svg" alt="Experience" height="36"/>
 
 - **Coding Instructor (Part-Time)**, Dreamers Academy · Oct 2026 – Present
